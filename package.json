@@ -1,6 +1,6 @@
 {
   "name": "dsh-pending-red",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Красный заголовок у сессий DeepSeek Harness, которые ждут вашего действия (подтверждение, план, вопрос).",
   "type": "module",
   "main": "lib/index.js",
@@ -19,8 +19,12 @@
     "LICENSE",
     "lib/index.js",
     "lib/client.js",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "test/client.test.mjs"
   ],
+  "scripts": {
+    "test": "node test/client.test.mjs"
+  },
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
