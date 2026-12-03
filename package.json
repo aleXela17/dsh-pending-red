@@ -1,0 +1,38 @@
+{
+  "name": "dsh-pending-red",
+  "version": "0.1.0",
+  "description": "Красный заголовок у сессий DeepSeek Harness, которые ждут вашего действия (подтверждение, план, вопрос).",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aleXela17/dsh-pending-red.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "files": [
+    "README.md",
+    "LICENSE",
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}

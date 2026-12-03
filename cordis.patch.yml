@@ -1,0 +1,7 @@
+# dsh-pending-red bundle patch: one loader row for the plugin package.
+# The browser half is picked up through the package's dsh.client declaration.
+# To turn the feature off without uninstalling: set `disabled: true` on the row
+# (or delete the row) and restart DSH.
+- insert:
+    - id: pending-red
+      name: 'dsh-pending-red'
